@@ -5,7 +5,7 @@ Welcome to my **Learning Roadmap**! This README tracks my progress in courses, b
 Let's see if I'll be able to learn all this stuff or not ,I'm excited !
 ---
 
-this will be Updated: Once a month \n
+this will be Updated: Once a month  
 My Current Focus: Spring boot + ML and python
 
 
@@ -110,5 +110,6 @@ My Current Focus: Spring boot + ML and python
 ---
 
 Let’s make **2026** the year of growth and mastery! 💪🎉
+
 
 
