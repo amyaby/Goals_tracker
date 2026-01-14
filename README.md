@@ -2,6 +2,11 @@
 # 🌟 **My Learning Journey Tracker** 🌟
 
 Welcome to my **Learning Roadmap**! This README tracks my progress in courses, books, and goals. Let’s crush these skills together! 🚀
+Let's see if I'll be able to learn all this stuff or not ,I'm excited !
+
+this will be Updated: Once a month 
+My Current Focus: Spring boot + ML and python
+
 
 ---
 
@@ -105,5 +110,3 @@ Welcome to my **Learning Roadmap**! This README tracks my progress in courses, b
 
 Let’s make **2026** the year of growth and mastery! 💪🎉
 
----
-**Amy**, you can copy this directly into your file.
