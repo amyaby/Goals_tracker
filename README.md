@@ -1,11 +1,11 @@
-# Goals_tracker
-# 🌟 **2026 Learning Journey Tracker** 🌟
 
-Welcome to my **2026 Learning Roadmap**! This README tracks my progress in courses, books, and goals. Let’s crush these skills together! 🚀
+# 🌟 **My Learning Journey Tracker** 🌟
+
+Welcome to my **Learning Roadmap**! This README tracks my progress in courses, books, and goals. Let’s crush these skills together! 🚀
 
 ---
 
-## 📚 **My Learning Goals for 2026**
+## 📚 **My Learning Goals**
 
 ### **🔹 Programming & Databases**
 | **Topic**               | **Resource**                          | **Progress** | **Notes**                     |
@@ -31,6 +31,13 @@ Welcome to my **2026 Learning Roadmap**! This README tracks my progress in cours
 |-------------------------|---------------------------------------|--------------|-------------------------------|
 | **Backend APIs & HTTP** | [Web HTTP: The Definitive Guide](https://www.oreilly.com/library/view/http-the-definitive/1565925092/) | ⬜⬜⬜⬜⬜ |                               |
 | **Docker**              | [Docker Docs](https://docs.docker.com/) | ⬜⬜⬜⬜⬜      |                               |
+| **REST**                | [REST API Tutorial](https://restfulapi.net/) | ⬜⬜⬜⬜⬜      |                               |
+| **FastAPI**             | [FastAPI Docs](https://fastapi.tiangolo.com/) | ⬜⬜⬜⬜⬜      |                               |
+| **Postman**             | [Postman Learning Center](https://learning.postman.com/) | ⬜⬜⬜⬜⬜      |                               |
+| **Spring Boot**         | [Spring Boot Docs](https://spring.io/projects/spring-boot) | ⬜⬜⬜⬜⬜      |                               |
+| **Angular**             | [Angular Docs](https://angular.io/docs) | ⬜⬜⬜⬜⬜      |                               |
+| **Microservices**       | [Microservices.io](https://microservices.io/) | ⬜⬜⬜⬜⬜      |                               |
+| **Smart Contracts**     | [Solidity Docs](https://docs.soliditylang.org/) | ⬜⬜⬜⬜⬜      |                               |
 
 ### **🔹 AI & Machine Learning**
 | **Topic**               | **Resource**                          | **Progress** | **Notes**                     |
@@ -41,11 +48,18 @@ Welcome to my **2026 Learning Roadmap**! This README tracks my progress in cours
 | **RAG**                 | [RAG Resources](https://example.com) | ⬜⬜⬜⬜⬜      |                               |
 | **OpenCV (TF+Keras)**   | [OpenCV Docs](https://docs.opencv.org/) | ⬜⬜⬜⬜⬜      |                               |
 
+### **🔹 Projects**
+| **Project**             | **Progress** | **Notes**                     |
+|-------------------------|--------------|-------------------------------|
+| **Transcendance**       | ⬜⬜⬜⬜⬜      |                               |
+| **Inception (Docker)**  | ⬜⬜⬜⬜⬜      |                               |
+
 ### **🔹 Books**
 | **Book**                          | **Progress** | **Notes**                     |
 |-----------------------------------|--------------|-------------------------------|
 | **Foundation of LLMs**            | ⬜⬜⬜⬜⬜      |                               |
 | **Hands-On Large Language Models**| ⬜⬜⬜⬜⬜      |                               |
+| **Web HTTP: The Definitive Guide** | ⬜⬜⬜⬜⬜      |                               |
 
 ### **🔹 Coding Platforms**
 | **Platform**      | **Progress** | **Notes**                     |
@@ -90,3 +104,6 @@ Welcome to my **2026 Learning Roadmap**! This README tracks my progress in cours
 ---
 
 Let’s make **2026** the year of growth and mastery! 💪🎉
+
+---
+**Amy**, you can copy this directly into your file.
